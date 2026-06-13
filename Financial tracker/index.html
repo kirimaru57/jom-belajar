@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ms">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#6c5ce7" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Jom Belajar" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta
+      name="description"
+      content="Permainan pembelajaran percuma untuk kanak-kanak berumur 3 hingga 5 tahun."
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Jom Belajar!</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <button class="brand" data-go-home aria-label="Kembali ke laman utama">
+        <span class="brand-mark">JB</span>
+        <span>Jom Belajar!</span>
+      </button>
+      <button class="star-pill" id="stars-button" aria-label="Jumlah bintang">
+        <span aria-hidden="true">★</span>
+        <strong id="star-total">0</strong>
+      </button>
+    </header>
+
+    <main id="app" tabindex="-1">
+      <section class="screen active" id="home-screen">
+        <div class="hero">
+          <div>
+            <p class="eyebrow">50 pembelajaran menyeronokkan</p>
+            <h1>Hai, kawan kecil!</h1>
+            <p>Jom pilih apa yang mahu dipelajari hari ini.</p>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <span>★</span><span>1</span><span>A</span>
+          </div>
+        </div>
+
+        <div class="continue-wrap" id="continue-wrap">
+          <button class="continue-card" id="continue-button"></button>
+        </div>
+
+        <div class="catalog-heading">
+          <div>
+            <p class="eyebrow">Pilih kategori</p>
+            <h2>Semua pembelajaran</h2>
+          </div>
+          <strong><span id="lesson-complete-count">0</span>/50 selesai</strong>
+        </div>
+        <div class="category-tabs" id="category-tabs"></div>
+        <div class="lesson-grid" id="lesson-grid"></div>
+
+        <button class="parent-link" id="parent-button">Untuk ibu bapa</button>
+      </section>
+
+      <section class="screen game-screen" id="game-screen">
+        <div class="game-heading">
+          <button class="round-button" data-go-home aria-label="Kembali">‹</button>
+          <div>
+            <p class="eyebrow" id="game-eyebrow">Permainan</p>
+            <h2 id="game-title">Mari bermain!</h2>
+          </div>
+          <div class="round-counter"><span id="round-now">1</span>/3</div>
+        </div>
+        <div class="progress-track"><div id="progress-bar"></div></div>
+
+        <div class="game-stage">
+          <p class="instruction" id="instruction"></p>
+          <button class="sound-button" id="sound-button" aria-label="Dengar arahan">
+            <span aria-hidden="true">♪</span> Dengar
+          </button>
+          <div id="question-area"></div>
+          <div class="answer-grid" id="answer-area"></div>
+          <p class="feedback" id="feedback" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="screen" id="complete-screen">
+        <div class="celebration">
+          <div class="big-star" aria-hidden="true">★</div>
+          <p class="eyebrow">Syabas!</p>
+          <h2>Hebat sekali!</h2>
+          <p>Kamu berjaya habiskan permainan.</p>
+          <div class="earned"><span>+3</span> bintang</div>
+          <button class="primary-button" id="next-lesson">Pembelajaran seterusnya</button>
+          <button class="primary-button" id="play-again">Main lagi</button>
+          <button class="secondary-button" data-go-home>Pilih permainan lain</button>
+        </div>
+      </section>
+
+      <section class="screen" id="parent-screen">
+        <div class="game-heading">
+          <button class="round-button" data-go-home aria-label="Kembali">‹</button>
+          <div>
+            <p class="eyebrow">Untuk ibu bapa</p>
+            <h2>Perkembangan anak</h2>
+          </div>
+        </div>
+        <div class="parent-panel">
+          <div class="total-card">
+            <span aria-hidden="true">★</span>
+            <div><strong id="parent-stars">0</strong><small>Bintang dikumpul</small></div>
+          </div>
+          <h3>Permainan diselesaikan</h3>
+          <div class="stats-grid" id="stats-grid"></div>
+          <div class="ios-tip">
+            <strong>Pasang pada iPhone</strong>
+            <p>Buka dalam Safari, tekan butang Kongsi, kemudian pilih “Add to Home Screen”.</p>
+          </div>
+          <p class="parent-note">
+            Semua rekod disimpan pada peranti ini sahaja. Aplikasi ini tidak mengumpul maklumat
+            peribadi dan boleh dimainkan tanpa internet.
+          </p>
+          <button class="reset-button" id="reset-progress">Kosongkan kemajuan</button>
+        </div>
+      </section>
+    </main>
+
+    <div class="confetti" id="confetti" aria-hidden="true"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
