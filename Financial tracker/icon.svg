@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="120" fill="#6c5ce7"/>
-  <path d="M105 355c0-45 37-82 82-82h138c45 0 82 37 82 82v28H105z" fill="#fff" opacity=".2"/>
-  <path d="m256 82 34 69 76 11-55 54 13 76-68-36-68 36 13-76-55-54 76-11z" fill="#ffd34f"/>
-  <text x="256" y="408" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="112" font-weight="700">JB</text>
-</svg>
